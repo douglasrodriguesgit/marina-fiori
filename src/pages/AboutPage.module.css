@@ -1,0 +1,250 @@
+.intro {
+  display: grid;
+  grid-template-columns: 5fr 7fr;
+  align-items: center;
+  gap: var(--space-3xl);
+  padding-block: var(--space-2xl) var(--space-3xl);
+}
+
+.portrait {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: var(--space-xl);
+}
+
+.portrait > :last-child {
+  flex: 1;
+  max-width: 24rem;
+}
+
+.vertical {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 3rem;
+  line-height: 1;
+  color: var(--color-border-strong);
+  white-space: nowrap;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  color: var(--color-text-muted);
+}
+
+.eyebrow::before {
+  content: "";
+  width: 2.5rem;
+  height: 1px;
+  background-color: var(--color-border-strong);
+}
+
+.title {
+  padding-bottom: var(--space-md);
+  position: relative;
+}
+
+.title::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 6rem;
+  height: 1px;
+  background-color: var(--color-gold);
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-md);
+  margin-top: var(--space-sm);
+}
+
+.statCard {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: var(--space-lg);
+  border-radius: var(--radius-lg);
+  background-color: var(--color-surface-low);
+}
+
+.statCard::after {
+  content: "";
+  position: absolute;
+  top: -1.5rem;
+  right: -1.5rem;
+  width: 5rem;
+  height: 5rem;
+  border-radius: 50%;
+  opacity: 0.6;
+}
+
+.sage::after {
+  background-color: var(--color-primary-fixed);
+}
+
+.rose::after {
+  background-color: var(--color-secondary-fixed);
+}
+
+.statValue {
+  position: relative;
+  z-index: 1;
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+  line-height: 1.1;
+  color: var(--color-primary);
+  margin-bottom: var(--space-sm);
+}
+
+.statValue span {
+  font-size: 0.6em;
+  vertical-align: 0.5em;
+}
+
+.statValue small {
+  font-family: var(--font-body);
+  font-size: 0.8125rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.statText {
+  font-size: 1.75rem;
+  font-style: italic;
+  color: var(--color-secondary);
+  padding-top: 0.5rem;
+}
+
+.standard {
+  padding: var(--space-lg);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+}
+
+.standardTitle {
+  margin-bottom: var(--space-md);
+}
+
+.standardList {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-sm) var(--space-lg);
+  color: var(--color-text-muted);
+}
+
+.standardList li {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.standardList svg {
+  color: var(--color-primary);
+  flex-shrink: 0;
+}
+
+.signature {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-lg);
+  padding-top: var(--space-md);
+}
+
+.signName {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 2rem;
+  line-height: 1.1;
+  color: var(--color-text);
+}
+
+.signActions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.highlightsHead {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: end;
+  gap: var(--space-xl);
+  margin-bottom: var(--space-xl);
+}
+
+.highlights {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--gutter);
+}
+
+.highlights > * {
+  padding: var(--space-xl) var(--space-lg);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+}
+
+@media (max-width: 1023px) {
+  .intro {
+    grid-template-columns: 1fr;
+    gap: var(--space-2xl);
+    padding-top: var(--space-xl);
+  }
+
+  .portrait {
+    justify-content: center;
+  }
+
+  .portrait > :last-child {
+    max-width: 20rem;
+  }
+
+  .vertical {
+    display: none;
+  }
+
+  .highlightsHead {
+    grid-template-columns: 1fr;
+    gap: var(--space-md);
+  }
+
+  .highlights {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 599px) {
+  .portrait > :last-child {
+    max-width: 16rem;
+  }
+
+  .cards,
+  .standardList {
+    grid-template-columns: 1fr;
+  }
+
+  .signature {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

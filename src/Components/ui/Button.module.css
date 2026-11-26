@@ -1,0 +1,83 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.625rem;
+  font-family: var(--font-body);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  border-radius: var(--radius);
+  border: 1px solid transparent;
+  white-space: nowrap;
+  transition:
+    background-color var(--dur) var(--ease),
+    color var(--dur) var(--ease),
+    border-color var(--dur) var(--ease),
+    transform var(--dur) var(--ease),
+    box-shadow var(--dur) var(--ease);
+}
+
+.md {
+  min-height: 3.25rem;
+  padding: 0.875rem 1.75rem;
+  font-size: 1rem;
+}
+
+.sm {
+  min-height: 2.5rem;
+  padding: 0.5rem 1.125rem;
+  font-size: 0.875rem;
+}
+
+.block {
+  display: flex;
+  width: 100%;
+}
+
+.primary {
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
+  box-shadow: var(--shadow-soft);
+}
+
+.primary:hover {
+  background-color: var(--color-primary-hover);
+  transform: translateY(-1px);
+}
+
+.secondary {
+  background-color: var(--color-surface-container);
+  color: var(--color-text);
+}
+
+.secondary:hover {
+  background-color: var(--color-surface-high);
+}
+
+.ghost {
+  background-color: transparent;
+  color: var(--color-primary);
+  border-color: var(--color-primary-soft);
+}
+
+.ghost:hover {
+  background-color: var(--color-primary-tint);
+}
+
+.light {
+  background-color: var(--color-surface);
+  color: var(--color-primary);
+  box-shadow: var(--shadow-soft);
+}
+
+.light:hover {
+  background-color: var(--color-bg);
+  transform: translateY(-1px);
+}
+
+@media (max-width: 767px) {
+  .md {
+    min-height: 3rem;
+    padding-inline: 1.5rem;
+  }
+}

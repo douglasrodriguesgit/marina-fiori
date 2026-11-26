@@ -1,0 +1,39 @@
+.item {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-md);
+}
+
+.card {
+  padding: var(--space-lg);
+  background-color: var(--color-surface-low);
+  border-radius: var(--radius-lg);
+}
+
+.icon {
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: var(--radius-md);
+}
+
+.sage {
+  background-color: var(--color-primary-fixed);
+  color: var(--color-primary);
+}
+
+.rose {
+  background-color: var(--color-secondary-fixed);
+  color: var(--color-secondary);
+}
+
+.gold {
+  background-color: var(--color-tertiary-fixed);
+  color: var(--color-tertiary);
+}
+
+.text {
+  margin-top: 0.25rem;
+}

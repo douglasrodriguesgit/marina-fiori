@@ -1,0 +1,102 @@
+:root {
+  /* ---------- Cor: marca ---------- */
+  --color-primary: #535f4f;
+  --color-primary-hover: #465242;
+  --color-primary-soft: #6e7b69;
+  --color-primary-tint: rgba(83, 95, 79, 0.08);
+  --color-primary-fixed: #d9e7d1;
+  --color-on-primary: #ffffff;
+
+  --color-secondary: #7e5443;
+  --color-secondary-container: #fdc5af;
+  --color-secondary-soft: #d8a48f;
+  --color-secondary-fixed: #ffdbcd;
+
+  --color-tertiary: #725a38;
+  --color-gold: #c5a880;
+  --color-tertiary-fixed: #fedeb2;
+
+  /* ---------- Cor: superfícies ---------- */
+  --color-bg: #fafaf3;
+  --color-surface: #ffffff;
+  --color-surface-low: #f4f4ee;
+  --color-surface-container: #eeeee8;
+  --color-surface-high: #e8e9e2;
+
+  /* ---------- Cor: texto e linhas ---------- */
+  --color-text: #1a1c19;
+  --color-text-muted: #444842;
+  --color-text-subtle: #757871;
+  --color-border: #e5e0d8;
+  --color-border-strong: #c4c8bf;
+  --color-on-dark: #f1f1eb;
+  --color-on-dark-muted: rgba(241, 241, 235, 0.72);
+  --color-on-dark-line: rgba(241, 241, 235, 0.15);
+  --color-overlay: rgba(26, 28, 25, 0.65);
+  --color-error: #ba1a1a;
+
+  /* ---------- Tipografia ---------- */
+  --font-display: "Poppins", sans-serif;
+  --font-body: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  /* ---------- Espaçamento ---------- */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2.5rem;
+  --space-2xl: 4rem;
+  --space-3xl: 6rem;
+  --gutter: 1.5rem;
+  --page-padding: 3rem;
+  --container-max: 1280px;
+  --container-narrow: 880px;
+
+  /* ---------- Raios ---------- */
+  --radius-sm: 0.25rem;
+  --radius: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+  --radius-full: 9999px;
+  --radius-arch: 999px 999px var(--radius-lg) var(--radius-lg);
+
+  /* ---------- Sombras ---------- */
+  --shadow-soft: 0 12px 32px -8px rgba(83, 95, 79, 0.1), 0 4px 12px -2px rgba(26, 28, 25, 0.04);
+  --shadow-card: 0 1px 2px rgba(26, 28, 25, 0.04);
+  --focus-ring: 0 0 0 3px rgba(83, 95, 79, 0.35);
+
+  /* ---------- Movimento ---------- */
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --dur-fast: 150ms;
+  --dur: 300ms;
+  --dur-slow: 500ms;
+
+  /* ---------- Header ---------- */
+  --header-h: 80px;
+  --header-bg: rgba(250, 250, 243, 0.85);
+}
+
+@media (max-width: 1023px) {
+  :root {
+    --page-padding: 2rem;
+    --gutter: 1.25rem;
+    --header-h: 68px;
+  }
+}
+
+@media (max-width: 767px) {
+  :root {
+    --page-padding: 1.25rem;
+    --gutter: 1rem;
+    --space-3xl: 4rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 0ms;
+    --dur: 0ms;
+    --dur-slow: 0ms;
+  }
+}

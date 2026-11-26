@@ -20,6 +20,7 @@ module.exports = {
       version: 'detect',
     },
   },
+  ignorePatterns: ['dist'],
   plugins: ['react-refresh'],
   rules: {
     'react-refresh/only-export-components': 'off',
@@ -28,5 +29,6 @@ module.exports = {
     'no-unsafe-finally': 'off',
     'no-unused-vars': 'off',
     'react/jsx-key': 'off',
+    'react/no-unknown-property': ['error', { ignore: ['fetchpriority'] }],
   },
 };

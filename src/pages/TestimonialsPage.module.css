@@ -1,0 +1,21 @@
+.slide {
+  height: auto;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-lg);
+  margin-top: var(--space-xl);
+}
+
+.counter {
+  min-width: 4rem;
+  text-align: center;
+  letter-spacing: 0.08em;
+}
+
+.tiles {
+  padding-bottom: var(--space-3xl);
+}

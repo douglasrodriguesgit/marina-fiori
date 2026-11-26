@@ -1,0 +1,20 @@
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.center {
+  align-items: center;
+  text-align: center;
+  margin-inline: auto;
+}
+
+.eyebrow {
+  color: var(--color-text-muted);
+}
+
+.lead {
+  max-width: 60ch;
+  margin-top: var(--space-sm);
+}

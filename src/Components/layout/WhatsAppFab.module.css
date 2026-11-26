@@ -1,0 +1,22 @@
+.fab {
+  position: fixed;
+  right: var(--page-padding);
+  bottom: calc(var(--space-lg) + env(safe-area-inset-bottom, 0px));
+  z-index: 40;
+  display: grid;
+  place-items: center;
+  width: 3.5rem;
+  height: 3.5rem;
+  border-radius: var(--radius-full);
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
+  box-shadow: var(--shadow-soft), 0 8px 24px -6px rgba(26, 28, 25, 0.25);
+  transition:
+    transform var(--dur) var(--ease),
+    background-color var(--dur) var(--ease);
+}
+
+.fab:hover {
+  background-color: var(--color-primary-hover);
+  transform: translateY(-2px) scale(1.04);
+}

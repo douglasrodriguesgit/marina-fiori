@@ -1,32 +1,31 @@
-import React from "react";
-import "./App.css";
-import Header from "./Components/Header";
-import { HashRouter, Route, Routes } from "react-router-dom";
-import Home from "./Components/Home/Home";
-import Portfolio from "./Components/Portfolio/Portfolio";
-import Price from "./Components/Price/Price";
-import AboutMe from "./Components/AboutMe/AboutMe";
-import Testimony from "./Components/Testimony/Testimony";
-import Whatsapp from "./Components/Whatsapp/Whatsapp";
-import Footer from "./Components/Footer/Footer";
+import { HashRouter, Navigate, Route, Routes } from "react-router-dom";
+import Layout from "./Components/layout/Layout";
+import HomePage from "./pages/HomePage";
+import AboutPage from "./pages/AboutPage";
+import PortfolioPage from "./pages/PortfolioPage";
+import TestimonialsPage from "./pages/TestimonialsPage";
+import PricingPage from "./pages/PricingPage";
+import NotFoundPage from "./pages/NotFoundPage";
 
-const App = () => {
+export default function App() {
   return (
-    <div>
-      <HashRouter>
-        <Header />
-        <Routes>
-          <Route path="/" element={<Home />} />
-          <Route path="portfolio" element={<Portfolio />} />
-          <Route path="meconheca" element={<AboutMe />} />
-          <Route path="preco" element={<Price />} />
-          <Route path="depoimentos" element={<Testimony />} />
-          <Route path="whatsapp" element={<Whatsapp />} />
-        </Routes>
-        <Footer />
-      </HashRouter>
-    </div>
-  );
-};
+    <HashRouter>
+      <Routes>
+        <Route element={<Layout />}>
+          <Route index element={<HomePage />} />
+          <Route path="sobre" element={<AboutPage />} />
+          <Route path="portfolio" element={<PortfolioPage />} />
+          <Route path="depoimentos" element={<TestimonialsPage />} />
+          <Route path="precos" element={<PricingPage />} />
 
-export default App;
+          {/* Compatibilidade com links antigos */}
+          <Route path="meconheca" element={<Navigate to="/sobre" replace />} />
+          <Route path="preco" element={<Navigate to="/precos" replace />} />
+          <Route path="whatsapp" element={<Navigate to="/" replace />} />
+
+          <Route path="*" element={<NotFoundPage />} />
+        </Route>
+      </Routes>
+    </HashRouter>
+  );
+}
