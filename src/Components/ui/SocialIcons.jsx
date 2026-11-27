@@ -23,6 +23,14 @@ export const InstagramIcon = ({ size = 20 }) => (
   </svg>
 );
 
+export const PinterestIcon = ({ size = 20 }) => (
+  <svg width={size} height={size} viewBox="0 0 24 24" {...base}>
+    <circle cx="12" cy="12" r="9" />
+    <path d="M9.5 20.5l2.2-9.5" />
+    <path d="M9.3 13.2c-.5-.7-.8-1.5-.8-2.4a3.6 3.6 0 0 1 7.2 0c0 2.2-1.3 3.9-3 3.9-.8 0-1.5-.4-1.8-1" />
+  </svg>
+);
+
 export const TikTokIcon = ({ size = 20 }) => (
   <svg width={size} height={size} viewBox="0 0 24 24" {...base}>
     <path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5" />

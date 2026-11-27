@@ -7,7 +7,7 @@ Regra: **nada desta lista entra no site sem confirmação.** Enquanto estiver pe
 
 | Item | Site atual | Mockups | Ação |
 |------|-----------|---------|------|
-| Endereço | Rua Professor Flávio Wusterberg, 1086, Campinas-SP (atualizado no commit `e7aeb8c`) | Rua Maria Monteiro, Cambuí, Ed. Jardim Botânico, Sala 42, CEP 13025-151 | **Manter o atual** até a cliente dizer o contrário. Pedir bairro e CEP |
+| Endereço | Rua Professor Flávio Wusterberg, 1086, Campinas-SP (atualizado no commit `e7aeb8c`) | Rua Maria Monteiro, Cambuí, Ed. Jardim Botânico, Sala 42, CEP 13025-151 | **Resolvido em 27/11/2026**: `site.js` passou a usar o endereço do mockup (Rua Maria Monteiro, Cambuí). Falta o número do prédio |
 | Bairro | (não informado) | "Cambuí" em vários títulos ("O refúgio de cuidado no Cambuí") | Confirmar; trocar por "Campinas" se não for Cambuí |
 | Horários | Seg–Sex 08–18h · Sáb–Dom 08–12h · Feriados fechado | Ter–Sex 09–19h · Sáb 09–17h · Dom–Seg fechado | Confirmar. A grade de datas do agendamento depende disso |
 | Redes | WhatsApp, TikTok, Instagram (sem URLs) | Instagram, Pinterest | Pedir as URLs reais de cada rede |

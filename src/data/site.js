@@ -9,22 +9,30 @@ export const site = {
     "Nail designer especialista em alongamento com fibra de vidro. Acabamento natural, espessura fininha e personalização para o seu estilo.",
   whatsapp: "5519988006300",
   whatsappLabel: "(19) 98800-6300",
+  footerText:
+    "Santuário de autocuidado e alta precisão em fibra de vidro e gel. Elegância natural concebida sob medida no Cambuí.",
+  // Redes: preencher URL e @ quando a cliente confirmar (o rodapé mostra o WhatsApp enquanto isso).
   instagram: "",
+  instagramHandle: "",
+  pinterest: "",
+  pinterestHandle: "",
   tiktok: "",
   address: {
-    street: "Rua Professor Flávio Wusterberg, 1086",
-    district: "",
+    street: "Rua Maria Monteiro",
+    district: "Cambuí",
+    complement: "Edifício Jardim Botânico, Sala 42",
     city: "Campinas",
     state: "SP",
-    zip: "",
+    zip: "13025-151",
   },
+  parking: "Estacionamento com manobrista",
   mapsUrl:
     "https://www.google.com/maps/search/?api=1&query=" +
-    encodeURIComponent("Rua Professor Flávio Wusterberg, 1086, Campinas - SP"),
+    encodeURIComponent("Rua Maria Monteiro, Edifício Jardim Botânico, Cambuí, Campinas - SP, 13025-151"),
   hours: [
-    { label: "Segunda a Sexta", value: "08:00 às 18:00" },
-    { label: "Sábado e Domingo", value: "08:00 às 12:00" },
-    { label: "Feriados", value: "Fechado" },
+    { label: "Segunda a Sexta", value: "08h às 18h" },
+    { label: "Sábado e Domingo", value: "08h às 12h" },
+    { label: "Feriados", value: "Fechado", closed: true },
   ],
   yearsOfExperience: 8,
 };

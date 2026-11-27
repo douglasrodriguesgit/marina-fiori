@@ -69,7 +69,7 @@ Isso também resolve o contraste: o `#6E7B69` com texto claro dá ≈ 4.47:1 (re
   --space-3xl: 6rem;          /* respiro entre seções no desktop */
   --gutter: 1.5rem;
   --page-padding: 3rem;       /* 2rem tablet, 1.25rem mobile (ver media queries) */
-  --container-max: 1280px;
+  --container-max: 1600px;
   --container-narrow: 880px;  /* blocos centrais: CTA, FAQ */
 
   /* ---------- Raios ---------- */
@@ -137,7 +137,7 @@ Escala (classes utilitárias em `src/styles/typography.css`; os valores mobile e
 
 | Faixa | Colunas | Gutter | Padding lateral |
 |-------|---------|--------|-----------------|
-| ≥ 1024px | 12 | 1.5rem | 3rem (conteúdo máx. 1280px) |
+| ≥ 1024px | 12 | 1.5rem | 3rem (conteúdo máx. 1600px) |
 | 768–1023px | 8 | 1.25rem | 2rem |
 | < 768px | 4 | 1rem | 1.25rem |
 
