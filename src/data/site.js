@@ -38,7 +38,6 @@ export const site = {
 };
 
 export const navLinks = [
-  { to: "/", label: "Início", end: true },
   { to: "/sobre", label: "Me conheça" },
   { to: "/portfolio", label: "Portfólio" },
   { to: "/depoimentos", label: "Depoimentos" },

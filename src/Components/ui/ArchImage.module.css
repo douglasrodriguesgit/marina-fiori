@@ -12,6 +12,26 @@
   z-index: 0;
 }
 
+/* Moldura em linhas: sage rente ao arco, dourada deslocada para baixo e à direita */
+.outlined::before,
+.outlined::after {
+  content: "";
+  position: absolute;
+  border-radius: var(--radius-arch);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.outlined::before {
+  inset: -0.75rem;
+  border: 1px solid var(--color-primary-soft);
+}
+
+.outlined::after {
+  inset: -0.375rem -1.25rem -1.25rem -0.375rem;
+  border: 1px solid var(--color-gold);
+}
+
 .img {
   position: relative;
   z-index: 1;

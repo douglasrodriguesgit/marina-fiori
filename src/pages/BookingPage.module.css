@@ -1,0 +1,546 @@
+/* ---------- Hero ---------- */
+.trust {
+  display: flex;
+  background-color: var(--color-surface-low);
+  border-radius: var(--radius-md);
+  padding: var(--space-md) 0;
+  font-size: 0.875rem;
+}
+
+.trust li {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding-inline: var(--space-lg);
+  white-space: nowrap;
+}
+
+.trust li + li {
+  border-left: 1px solid var(--color-border);
+}
+
+.trust svg {
+  color: var(--color-primary);
+}
+
+/* ---------- Estados de carga ---------- */
+.state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-md);
+  padding: var(--space-2xl) var(--space-lg);
+  background-color: var(--color-surface);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-soft);
+  text-align: center;
+  color: var(--color-text-muted);
+}
+
+/* ---------- Passos ---------- */
+.steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+  gap: var(--gutter);
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+  padding: 1.75rem;
+  background-color: var(--color-surface);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-soft);
+}
+
+.stepHeader {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.stepNumber {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: 50%;
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.headerAside {
+  margin-left: auto;
+  white-space: nowrap;
+}
+
+.duration {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.125rem 0.625rem;
+  border-radius: var(--radius-full);
+  background-color: var(--color-secondary-fixed);
+  color: var(--color-secondary);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+/* ---------- Dias ---------- */
+.days {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-sm);
+}
+
+.day {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+  padding: var(--space-md) var(--space-sm);
+  border-radius: var(--radius-md);
+  border: 1px solid transparent;
+  background-color: var(--color-surface-low);
+  color: var(--color-text-muted);
+  transition:
+    background-color var(--dur-fast) var(--ease),
+    border-color var(--dur-fast) var(--ease);
+}
+
+.dayNumber {
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  line-height: 1.1;
+  color: var(--color-text);
+}
+
+.day:hover:not(:disabled),
+.slot:hover:not(:disabled) {
+  border-color: var(--color-primary-soft);
+}
+
+.day:disabled {
+  background-color: transparent;
+  border-color: var(--color-surface-container);
+  color: var(--color-text-subtle);
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.day:disabled .dayNumber {
+  color: inherit;
+}
+
+.day.selected,
+.slot.selected {
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
+  box-shadow: var(--shadow-soft);
+}
+
+.day.selected .dayNumber {
+  color: inherit;
+}
+
+.pager {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-md);
+}
+
+.pager button {
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 50%;
+  background-color: var(--color-surface-low);
+  color: var(--color-primary);
+}
+
+.pager button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.ambience {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  margin-top: auto;
+  padding: var(--space-md);
+  background-color: var(--color-surface-low);
+  border-radius: var(--radius-md);
+}
+
+.ambienceIcon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 3rem;
+  height: 3rem;
+  border-radius: var(--radius);
+  background-color: var(--color-primary-fixed);
+  color: var(--color-primary);
+}
+
+/* ---------- Horários ---------- */
+.slots {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-sm);
+}
+
+.slot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  padding: var(--space-md);
+  border-radius: var(--radius-md);
+  border: 1px solid transparent;
+  background-color: var(--color-surface-low);
+  color: var(--color-text-muted);
+  text-align: left;
+  transition:
+    background-color var(--dur-fast) var(--ease),
+    border-color var(--dur-fast) var(--ease);
+}
+
+.slot > span:first-child {
+  display: flex;
+  flex-direction: column;
+}
+
+.slotTime {
+  font-size: 1.125rem;
+  font-weight: 500;
+  line-height: 1.3;
+  color: var(--color-text);
+}
+
+.chip {
+  padding: 0.125rem 0.625rem;
+  border-radius: var(--radius-full);
+  background-color: var(--color-primary-fixed);
+  color: var(--color-primary);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+
+.slot.selected .slotTime {
+  color: inherit;
+}
+
+.slot.selected .chip {
+  background-color: var(--color-surface);
+  color: var(--color-text);
+}
+
+.slot:disabled {
+  background-color: transparent;
+  border-color: var(--color-surface-container);
+  color: var(--color-text-subtle);
+  cursor: not-allowed;
+}
+
+.slot:disabled .slotTime {
+  color: inherit;
+}
+
+.slot:disabled .chip {
+  background-color: var(--color-surface-container);
+  color: var(--color-text-subtle);
+}
+
+.note {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-sm);
+  margin-top: auto;
+}
+
+.note svg {
+  flex-shrink: 0;
+  margin-top: 0.125rem;
+}
+
+/* ---------- Formulário ---------- */
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.control {
+  position: relative;
+}
+
+.control input,
+.control select {
+  width: 100%;
+  min-height: 3rem;
+  padding: 0.75rem 2.75rem 0.75rem 1rem;
+  border: 1px solid transparent;
+  border-radius: var(--radius);
+  background-color: var(--color-surface-low);
+  appearance: none;
+  transition: border-color var(--dur-fast) var(--ease);
+}
+
+.control input::placeholder {
+  color: var(--color-text-subtle);
+}
+
+.control input:focus-visible,
+.control select:focus-visible {
+  border-color: var(--color-primary);
+  border-radius: var(--radius);
+}
+
+.control [aria-invalid="true"] {
+  border-color: var(--color-error);
+}
+
+.control svg {
+  position: absolute;
+  top: 50%;
+  right: 1rem;
+  transform: translateY(-50%);
+  color: var(--color-text-subtle);
+  pointer-events: none;
+}
+
+.error {
+  font-size: 0.8125rem;
+  color: var(--color-error);
+}
+
+.summary {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  padding: var(--space-md);
+  background-color: var(--color-surface-low);
+  border-radius: var(--radius-md);
+}
+
+.summary div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+}
+
+.summary dt {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-sm);
+  font-size: 0.8125rem;
+  color: var(--color-text-muted);
+  white-space: nowrap;
+}
+
+.summary dd {
+  font-weight: 500;
+  text-align: right;
+}
+
+.code {
+  font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;
+  letter-spacing: 0.12em;
+}
+
+.centered {
+  text-align: center;
+}
+
+.inlineLink {
+  font-weight: 600;
+  color: var(--color-primary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.card button[type="submit"]:disabled {
+  opacity: 0.7;
+  cursor: progress;
+  transform: none;
+}
+
+.success {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  height: 100%;
+}
+
+.successIcon {
+  color: var(--color-primary);
+}
+
+.textButton {
+  align-self: center;
+  margin-top: auto;
+  font-weight: 600;
+  font-size: 0.875rem;
+  color: var(--color-primary);
+}
+
+.textButton:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* ---------- Faixa de pagamento ---------- */
+.payment {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  margin-top: var(--space-xl);
+  padding: var(--space-lg);
+  background-color: var(--color-surface-low);
+  border-radius: var(--radius-lg);
+}
+
+.paymentIcon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  background-color: var(--color-secondary-fixed);
+  color: var(--color-secondary);
+}
+
+.policy {
+  margin-left: auto;
+  padding: 0.375rem 0.875rem;
+  border-radius: var(--radius-full);
+  background-color: var(--color-surface);
+  color: var(--color-tertiary);
+  white-space: nowrap;
+}
+
+/* ---------- Cards finais ---------- */
+.extras {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--gutter);
+}
+
+.photo {
+  position: relative;
+  min-height: 16rem;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.photo img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.photo figcaption {
+  position: absolute;
+  inset: auto 0 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  padding: var(--space-2xl) var(--space-lg) var(--space-lg);
+  background: linear-gradient(to top, var(--color-overlay), transparent);
+  color: #fff;
+}
+
+.photo figcaption :global(.title-lg) {
+  color: inherit;
+}
+
+.doubt {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-md);
+  padding: var(--space-lg);
+  background-color: var(--color-surface-container);
+  border-radius: var(--radius-lg);
+}
+
+.doubtIcon {
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  background-color: var(--color-surface-high);
+  color: var(--color-primary);
+}
+
+.doubtLink {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-sm);
+  margin-top: auto;
+  font-weight: 600;
+  color: var(--color-primary);
+}
+
+.doubtLink:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* ---------- Responsivo ---------- */
+@media (max-width: 1199px) {
+  .steps,
+  .extras {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .steps > :last-child,
+  .extras > :last-child {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 767px) {
+  .steps,
+  .extras {
+    grid-template-columns: 1fr;
+  }
+
+  .card {
+    padding: var(--space-lg);
+  }
+
+  .trust {
+    flex-wrap: wrap;
+    padding: var(--space-sm) 0;
+  }
+
+  .trust li {
+    padding-block: var(--space-xs);
+  }
+
+  .payment {
+    flex-wrap: wrap;
+  }
+
+  .policy {
+    margin-left: 0;
+    white-space: normal;
+  }
+}

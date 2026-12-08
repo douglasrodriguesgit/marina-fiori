@@ -2,11 +2,10 @@ import { ArrowRight, CalendarDays, Clock } from "lucide-react";
 import Badge from "../ui/Badge";
 import Button from "../ui/Button";
 import { formatPrice } from "../../data/services";
-import { buildWhatsAppUrl, messages } from "../../lib/whatsapp";
 import styles from "./ServiceCard.module.css";
 
 export default function ServiceCard({ service }) {
-  const { name, category, badgeVariant, duration, price, description, featured } = service;
+  const { id, name, category, badgeVariant, duration, price, description, featured } = service;
 
   return (
     <article className={`${styles.card} ${featured ? styles.featured : ""}`}>
@@ -29,7 +28,7 @@ export default function ServiceCard({ service }) {
           <span className={styles.amount}>{formatPrice(price)}</span>
         </div>
         <Button
-          href={buildWhatsAppUrl(messages.service(name))}
+          to={`/agendar?servico=${id}`}
           variant={featured ? "primary" : "secondary"}
           size="sm"
           icon={featured ? ArrowRight : CalendarDays}

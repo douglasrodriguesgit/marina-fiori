@@ -1,4 +1,4 @@
-import { Award, CalendarDays, Gem, MapPin, Sparkles } from "lucide-react";
+import { Award, CalendarDays, Clock, Gem, MapPin, Sparkles } from "lucide-react";
 import Badge from "../Components/ui/Badge";
 import Button from "../Components/ui/Button";
 import ArchImage from "../Components/ui/ArchImage";
@@ -67,6 +67,15 @@ export default function HomePage() {
               <div>
                 <p className={`eyebrow ${styles.floatingEyebrow}`}>Especialista em fibra de vidro</p>
                 <p className="body-sm muted">{site.yearsOfExperience} anos transformando a rotina de mulheres.</p>
+              </div>
+            </div>
+            <div className={`${styles.floating} ${styles.floatingTop}`}>
+              <Clock size={18} aria-hidden="true" className={styles.floatingIcon} />
+              <div>
+                <p className={`eyebrow ${styles.floatingEyebrow}`}>{site.hours[0].label}</p>
+                <p className="body-sm muted">
+                  {site.hours[0].value} · {site.address.district}
+                </p>
               </div>
             </div>
           </ArchImage>

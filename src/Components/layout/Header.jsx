@@ -35,8 +35,6 @@ export default function Header() {
     };
   }, [open]);
 
-  const bookingUrl = buildWhatsAppUrl(messages.booking);
-
   return (
     <header className={`${styles.header} ${scrolled || open ? styles.scrolled : ""}`}>
       <div className={`container ${styles.bar}`}>
@@ -59,7 +57,7 @@ export default function Header() {
         </nav>
 
         <div className={styles.actions}>
-          <Button href={bookingUrl} size="sm" icon={CalendarDays} className={styles.cta}>
+          <Button to="/agendar" size="sm" icon={CalendarDays} className={styles.cta}>
             Agendar horário
           </Button>
           <button
@@ -90,7 +88,7 @@ export default function Header() {
               </li>
             ))}
           </ul>
-          <Button href={bookingUrl} icon={CalendarDays} block>
+          <Button to="/agendar" icon={CalendarDays} block>
             Agendar horário
           </Button>
           <div className={styles.mobileSocial}>

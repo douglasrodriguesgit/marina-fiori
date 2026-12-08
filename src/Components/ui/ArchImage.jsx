@@ -1,9 +1,12 @@
 import styles from "./ArchImage.module.css";
 
-/** Moldura "Atelier Arch": topo em arco, base levemente arredondada. */
+/**
+ * Moldura "Atelier Arch": topo em arco, base levemente arredondada.
+ * frame: true (bloco recuado atrás da foto) | "outline" (linhas finas sage e dourada) | false
+ */
 export default function ArchImage({ src, alt, frame = true, priority = false, className = "", children }) {
   return (
-    <div className={`${styles.wrap} ${frame ? styles.framed : ""} ${className}`}>
+    <div className={`${styles.wrap} ${frame === "outline" ? styles.outlined : frame ? styles.framed : ""} ${className}`}>
       <img
         className={styles.img}
         src={src}

@@ -83,7 +83,7 @@ export default function TestimonialsPage() {
           title="Faça parte dessas histórias"
           text="Cada atendimento é pensado para que você saia com unhas bonitas, saudáveis e a sua cara."
           actions={
-            <Button href={buildWhatsAppUrl(messages.booking)} icon={CalendarDays}>
+            <Button to="/agendar" icon={CalendarDays}>
               Agende seu horário também
             </Button>
           }

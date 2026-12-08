@@ -14,6 +14,7 @@
   transition:
     transform var(--dur) var(--ease),
     background-color var(--dur) var(--ease);
+    border: 1px solid #fafaf3;
 }
 
 .fab:hover {

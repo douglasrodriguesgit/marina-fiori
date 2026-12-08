@@ -1,0 +1,27 @@
+{
+  "name": "marina-fiori-api",
+  "private": true,
+  "version": "1.0.0",
+  "description": "API de agendamento do Atelier Marina Fiori (Node + Express + MySQL)",
+  "type": "module",
+  "main": "src/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js",
+    "db:up": "docker compose up -d",
+    "db:down": "docker compose down",
+    "db:setup": "node scripts/db-setup.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0",
+    "mysql2": "^3.11.5"
+  }
+}

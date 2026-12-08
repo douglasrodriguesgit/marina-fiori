@@ -1,6 +1,7 @@
 module.exports = {
   env: {
     browser: true,
+    es2021: true,
   },
   extends: [
     'eslint:recommended',
@@ -21,6 +22,7 @@ module.exports = {
     },
   },
   ignorePatterns: ['dist'],
+  overrides: [{ files: ['server/**/*.js'], env: { node: true, browser: false } }],
   plugins: ['react-refresh'],
   rules: {
     'react-refresh/only-export-components': 'off',

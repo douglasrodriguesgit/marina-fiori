@@ -127,7 +127,7 @@ export default function AboutPage() {
           text="Reserve seu horário com antecedência para garantir o momento perfeito na sua semana."
           actions={
             <>
-              <Button href={buildWhatsAppUrl(messages.booking)} icon={CalendarDays}>
+              <Button to="/agendar" icon={CalendarDays}>
                 Agendar meu horário
               </Button>
               <Button to="/portfolio" variant="light">

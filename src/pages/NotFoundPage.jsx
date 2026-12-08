@@ -19,7 +19,7 @@ export default function NotFoundPage() {
       />
       <div className="container" style={{ display: "flex", justifyContent: "center", gap: "1rem", flexWrap: "wrap" }}>
         <Button to="/">Voltar ao início</Button>
-        <Button href={buildWhatsAppUrl(messages.booking)} variant="secondary" icon={CalendarDays}>
+        <Button to="/agendar" variant="secondary" icon={CalendarDays}>
           Agendar horário
         </Button>
       </div>

@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import {
   ArrowRight,
   ArrowUpRight,
+  CalendarClock,
   CalendarDays,
   Car,
   ChevronRight,
@@ -24,7 +25,6 @@ const external = { target: "_blank", rel: "noopener noreferrer" };
 
 export default function Footer() {
   const { address } = site;
-  const bookingUrl = buildWhatsAppUrl(messages.booking);
   const streetLine = [address.street, address.district].filter(Boolean).join(", ");
   const cityLine = [`${address.city} – ${address.state}`, address.zip].filter(Boolean).join(", ");
 
@@ -48,7 +48,8 @@ export default function Footer() {
     { label: "Me conheça", to: "/sobre", Icon: User },
     { label: "Portfólio", to: "/portfolio", Icon: LayoutGrid },
     { label: "Preços & Serviços", to: "/precos", Icon: Tag },
-    { label: "Agendamento", href: bookingUrl, Icon: CalendarDays },
+    { label: "Agendamento", to: "/agendar", Icon: CalendarDays },
+    { label: "Remarcar horário", to: "/remarcar", Icon: CalendarClock },
   ];
 
   return (
@@ -124,7 +125,7 @@ export default function Footer() {
         <nav className={styles.col} aria-label="Rodapé">
           <h2 className={styles.title}>Menu exclusivo</h2>
           <ul className={styles.menu}>
-            {menu.map(({ label, to, href, Icon }) => {
+            {menu.map(({ label, to, Icon }) => {
               const content = (
                 <>
                   <Icon size={20} aria-hidden="true" />
@@ -134,22 +135,16 @@ export default function Footer() {
               );
               return (
                 <li key={label}>
-                  {to ? (
-                    <Link to={to}>{content}</Link>
-                  ) : (
-                    <a href={href} {...external}>
-                      {content}
-                    </a>
-                  )}
+                  <Link to={to}>{content}</Link>
                 </li>
               );
             })}
           </ul>
-          <a className={styles.cta} href={bookingUrl} {...external}>
+          <Link className={styles.cta} to="/agendar">
             <CalendarDays size={18} aria-hidden="true" />
             Reservar Horário
             <ArrowRight size={18} aria-hidden="true" />
-          </a>
+          </Link>
         </nav>
       </div>
 

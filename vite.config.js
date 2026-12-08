@@ -6,4 +6,10 @@ import svgr from "vite-plugin-svgr";
 export default defineConfig({
   plugins: [react(), svgr()],
   base: "/marina-fiori",
+  // Em desenvolvimento, /api vai para a API de agendamento (pasta server/).
+  server: {
+    proxy: {
+      "/api": "http://localhost:3333",
+    },
+  },
 });

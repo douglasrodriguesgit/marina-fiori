@@ -73,7 +73,7 @@ export default function PortfolioPage() {
           text={`Realize agora o seu agendamento com a ${site.name} e escolha o procedimento ideal para você.`}
           actions={
             <>
-              <Button href={buildWhatsAppUrl(messages.booking)} icon={CalendarDays}>
+              <Button to="/agendar" icon={CalendarDays}>
                 Realizar agendamento
               </Button>
               <Button href={buildWhatsAppUrl(messages.doubt)} variant="secondary" iconLeft={WhatsAppIcon}>

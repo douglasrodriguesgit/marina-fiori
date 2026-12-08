@@ -132,6 +132,8 @@ Ficam como **opcionais da Fase 4**: só entram se a cliente aprovar.
 
 ## 6. Agendar (`/agendar`): `agendamento.png`
 
+> **Atualização (27/11/2026):** a Fase 2 foi implementada com back-end próprio (Node + MySQL). O que vale hoje está em [07-agendamento.md](07-agendamento.md); o texto abaixo fica como histórico da Fase 1.
+
 **Decisão de escopo:** sem back-end, não dá para mostrar vagas reais, horários "Agendado" nem confirmar reserva. Exibir disponibilidade falsa geraria conflito de agenda. Então:
 
 ✦ **Fase 1 (esta implementação): pedido de agendamento via WhatsApp.** Mesmo layout de 3 colunas, mas os passos 1 e 2 coletam **preferência**, não reserva:

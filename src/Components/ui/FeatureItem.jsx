@@ -1,9 +1,9 @@
 import styles from "./FeatureItem.module.css";
 
-/** tone: sage | rose | gold · surface: card (fundo recuado) | plain */
+/** tone: sage | rose | gold · surface: card (fundo recuado) | tint (fundo na cor do tom) | plain */
 export default function FeatureItem({ icon: Icon, title, children, tone = "sage", surface = "card" }) {
   return (
-    <div className={`${styles.item} ${styles[surface]}`}>
+    <div className={`${styles.item} ${styles[surface]}`} data-tone={tone}>
       <span className={`${styles.icon} ${styles[tone]}`} aria-hidden="true">
         <Icon size={20} strokeWidth={1.6} />
       </span>

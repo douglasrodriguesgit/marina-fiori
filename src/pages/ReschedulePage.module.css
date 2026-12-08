@@ -1,0 +1,432 @@
+/* Estilos próprios da remarcação. Cards, horários, campos e resumo vêm de BookingPage.module.css. */
+
+/* ---------- Localizar reserva ---------- */
+.lookup {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  align-items: center;
+  gap: var(--space-xl);
+  padding: var(--space-xl);
+  background-color: var(--color-surface-low);
+  border-radius: var(--radius-lg);
+}
+
+.search {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  padding-right: var(--space-xl);
+  border-right: 1px solid var(--color-border);
+}
+
+.searchTitle {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.searchTitle svg {
+  color: var(--color-primary);
+}
+
+.searchRow {
+  display: flex;
+  gap: var(--space-sm);
+}
+
+.searchRow > :first-child {
+  flex: 1;
+  min-width: 0;
+}
+
+.codeInput {
+  background-color: var(--color-surface) !important;
+  font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;
+  letter-spacing: 0.12em;
+}
+
+.inlineLink {
+  font-weight: 600;
+  color: var(--color-primary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Cartão da reserva atual */
+.current {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-md);
+  padding: var(--space-lg);
+  background-color: var(--color-surface);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-soft);
+}
+
+.currentHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+  width: 100%;
+}
+
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  padding: 0.25rem 0.75rem;
+  border-radius: var(--radius-full);
+  background-color: var(--color-surface-container);
+  color: var(--color-text-muted);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.statusActive {
+  background-color: var(--color-primary-fixed);
+  color: var(--color-primary);
+}
+
+.statusActive::before {
+  content: "";
+  width: 0.375rem;
+  height: 0.375rem;
+  border-radius: 50%;
+  background-color: currentColor;
+}
+
+.currentGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-md);
+  width: 100%;
+}
+
+.currentGrid dt {
+  margin-bottom: 0.25rem;
+}
+
+.price {
+  font-size: 0.875rem;
+  color: var(--color-secondary);
+}
+
+.inlineIcon {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.currentNote {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-sm);
+  width: 100%;
+  padding: var(--space-sm) var(--space-md);
+  background-color: var(--color-surface-low);
+  border-radius: var(--radius-md);
+}
+
+.currentNote svg {
+  flex-shrink: 0;
+  margin-top: 0.125rem;
+}
+
+.placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
+  min-height: 11rem;
+  padding: var(--space-lg);
+  border: 1px dashed var(--color-border-strong);
+  border-radius: var(--radius-lg);
+  color: var(--color-text-subtle);
+  text-align: center;
+}
+
+/* ---------- Passos ---------- */
+.steps {
+  margin-top: var(--space-xl);
+}
+
+/* Lista vertical de dias */
+.dayList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.dayRow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  width: 100%;
+  padding: 0.75rem var(--space-md);
+  border: 1px solid transparent;
+  border-radius: var(--radius-md);
+  background-color: var(--color-surface-low);
+  color: var(--color-text-muted);
+  text-align: left;
+  transition:
+    background-color var(--dur-fast) var(--ease),
+    border-color var(--dur-fast) var(--ease);
+}
+
+.dayRow:hover:not(:disabled) {
+  border-color: var(--color-primary-soft);
+}
+
+.dayBadge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-shrink: 0;
+  width: 2.75rem;
+  padding: 0.25rem 0;
+  border-radius: var(--radius);
+  background-color: var(--color-surface);
+  color: var(--color-text);
+}
+
+.dayWeek {
+  font-size: 0.625rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-text-subtle);
+}
+
+.dayNum {
+  font-size: 1.125rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.dayText {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+}
+
+.dayTitle {
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.dayChip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  flex-shrink: 0;
+  padding: 0.125rem 0.625rem;
+  border-radius: var(--radius-full);
+  background-color: var(--color-primary-fixed);
+  color: var(--color-primary);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.daySelected {
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
+  box-shadow: var(--shadow-soft);
+}
+
+.daySelected .dayTitle {
+  color: inherit;
+}
+
+.daySelected .dayBadge {
+  background-color: rgba(255, 255, 255, 0.16);
+  color: inherit;
+}
+
+.daySelected .dayWeek {
+  color: inherit;
+}
+
+.daySelected .dayChip {
+  background-color: var(--color-surface);
+  color: var(--color-text);
+}
+
+.dayRow:disabled {
+  background-color: transparent;
+  border-color: var(--color-surface-container);
+  color: var(--color-text-subtle);
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.dayRow:disabled .dayTitle,
+.dayRow:disabled .dayBadge {
+  color: inherit;
+}
+
+.dayRow:disabled .dayChip {
+  background-color: var(--color-surface-container);
+  color: var(--color-text-subtle);
+}
+
+/* Caixas de aviso no rodapé dos cards */
+.policyBox,
+.special {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-sm);
+  margin-top: auto;
+  padding: var(--space-md);
+  background-color: var(--color-surface-low);
+  border-radius: var(--radius-md);
+}
+
+.policyBox svg {
+  flex-shrink: 0;
+  color: var(--color-primary);
+}
+
+.special svg {
+  flex-shrink: 0;
+  color: var(--color-secondary);
+}
+
+/* ---------- Confirmação ---------- */
+.confirm {
+  outline: 1px solid var(--color-border);
+}
+
+.finalStep {
+  color: var(--color-secondary);
+}
+
+.compareBox {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  padding: var(--space-md);
+  background-color: var(--color-surface-low);
+  border-radius: var(--radius-md);
+}
+
+.compareRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+}
+
+.compareService {
+  font-weight: 500;
+  text-align: right;
+}
+
+.compare {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-sm);
+}
+
+.compareOld,
+.compareNew {
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
+  padding: var(--space-md);
+  border-radius: var(--radius-md);
+}
+
+.compareOld {
+  background-color: var(--color-surface-container);
+  color: var(--color-text-subtle);
+}
+
+.compareNew {
+  background-color: var(--color-primary-fixed);
+  color: var(--color-primary);
+}
+
+.compareNew strong {
+  font-weight: 600;
+}
+
+.compareEmpty {
+  background-color: transparent;
+  border: 1px dashed var(--color-border-strong);
+  color: var(--color-text-subtle);
+}
+
+.compareEmpty strong {
+  font-weight: 400;
+}
+
+/* ---------- Faixa de política ---------- */
+.policyBand {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  padding: var(--space-lg);
+  background-color: var(--color-surface-low);
+  margin-top: var(--space-xl);
+  border-radius: var(--radius-lg);
+}
+
+.policyIcon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 50%;
+  background-color: var(--color-primary-fixed);
+  color: var(--color-primary);
+}
+
+.policyButton {
+  margin-left: auto;
+  flex-shrink: 0;
+}
+
+/* ---------- Responsivo ---------- */
+@media (max-width: 1023px) {
+  .lookup {
+    grid-template-columns: 1fr;
+  }
+
+  .search {
+    padding-right: 0;
+    padding-bottom: var(--space-xl);
+    border-right: 0;
+    border-bottom: 1px solid var(--color-border);
+  }
+}
+
+@media (max-width: 599px) {
+  .lookup {
+    padding: var(--space-lg);
+  }
+
+  .searchRow {
+    flex-direction: column;
+  }
+
+  .currentGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .policyBand {
+    flex-wrap: wrap;
+  }
+
+  .policyButton {
+    margin-left: 0;
+    width: 100%;
+  }
+}

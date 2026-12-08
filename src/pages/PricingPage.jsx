@@ -76,10 +76,10 @@ export default function PricingPage() {
               Reserve seu momento de cuidado <em className="accent">e beleza</em>
             </>
           }
-          text="Escolha o procedimento e fale comigo pelo WhatsApp para combinarmos o melhor dia e horário."
+          text="Escolha o procedimento, o dia e o horário na agenda online do atelier."
           actions={
-            <Button href={buildWhatsAppUrl(messages.booking)} variant="light" iconLeft={CalendarDays}>
-              Agendar pelo WhatsApp
+            <Button to="/agendar" variant="light" iconLeft={CalendarDays}>
+              Escolher data e horário
             </Button>
           }
         />
